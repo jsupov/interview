@@ -60,7 +60,7 @@ class Board {
     public function dump() {
         for ($y = 8; $y >= 1; $y--) {
             echo "$y ";
-            for ($x = 'a'; $x <= 'h'; $x++) {
+            foreach (range('a', 'h') as $x) {
                 if (isset($this->figures[$x][$y])) {
                     echo $this->figures[$x][$y];
                 } else {
